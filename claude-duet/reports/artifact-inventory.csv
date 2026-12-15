@@ -1,0 +1,15 @@
+path,class,confidence,reason,size,last_commit,commits,named_by
+.gitignore,final,high,"entry point, manifest or root config",28,2026-09-15,1,0
+.nojekyll,supporting,low,content nothing names; could be a finished deliverable or a leftover (guess),0,2026-09-15,1,0
+LICENSE,final,high,"entry point, manifest or root config",1068,2026-09-15,1,0
+README.md,final,high,"entry point, manifest or root config",2066,2026-09-15,2,0
+audio/make_es_voice.py,supporting,medium,lives in a supporting folder,2297,2026-09-15,1,0
+audio/santosha-ii42-es-dalia.mp3,supporting,medium,lives in a supporting folder,418320,2026-09-15,1,3
+audio/santosha-ii42-es.txt,supporting,medium,lives in a supporting folder,1018,2026-09-15,1,1
+build.py,final,medium,named by 5 other file(s),11311,2026-09-15,2,5
+config.json,final,medium,named by 3 other file(s),2201,2026-09-16,5,3
+decks.json,final,medium,named by 4 other file(s),58944,2026-09-15,3,4
+index.html,final,high,"entry point, manifest or root config",140092,2026-09-16,8,3
+sources/four-chapters-on-freedom-p201-sutra-42.txt,supporting,low,content nothing names; could be a finished deliverable or a leftover (guess),1423,2026-09-15,1,0
+template.html,final,medium,named by 3 other file(s),85274,2026-09-16,8,3
+tests/test_santosha_reader.py,supporting,medium,lives in a supporting folder,11187,2026-09-16,5,0
