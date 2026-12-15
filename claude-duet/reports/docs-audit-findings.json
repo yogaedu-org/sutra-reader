@@ -1,0 +1,42 @@
+{
+ "repo": "yogaedu-org__sutra-reader",
+ "tracked_files": 14,
+ "opdocs": [
+  {
+   "file": "README.md",
+   "lines": 40,
+   "last_commit": "2026-09-15"
+  }
+ ],
+ "opdoc_count": 1,
+ "code_files": 7,
+ "env_in_code": 0,
+ "has_config": true,
+ "tests": 1,
+ "test_timing": false,
+ "last_commit": "2026-09-16",
+ "default_branch": "main",
+ "hardcoded_total": 0,
+ "findings": [
+  {
+   "kind": "missing-claude-md",
+   "severity": "low",
+   "file": "",
+   "line": 0,
+   "text": "No CLAUDE.md or AGENTS.md at the root",
+   "evidence": "agents working here get no repo rules",
+   "guess": false
+  },
+  {
+   "kind": "tests-no-runtime",
+   "severity": "medium",
+   "file": "tests/test_santosha_reader.py",
+   "line": 0,
+   "text": "1 test files, no sign any of them report run time",
+   "evidence": "KA standard: every long-running test, harness or suite reports how long it took",
+   "guess": true
+  }
+ ],
+ "ignored_local_refs": 0,
+ "seconds": 0.0
+}
